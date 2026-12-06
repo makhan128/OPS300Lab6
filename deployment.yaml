@@ -17,6 +17,7 @@ spec:
       imagePullSecrets:
         - name: creds
       containers:
-        - name: democontainer
-          image: registry.assign.makhan128.300.ops:5000/testbox
-          command: ["/bin/sh", "-c", "while true; do sleep 3600; done"]
+        - name: webapp
+          image: registry.assign.makhan128.300.ops:5000/webapp:latest
+          ports:
+            - containerPort: 80
